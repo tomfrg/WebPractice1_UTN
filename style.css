@@ -1,0 +1,84 @@
+*{
+  padding: 0%;
+  margin: 0%;
+}
+
+html, body, main {
+    height: 100%;
+    background-color: #f5f5dc;
+}
+
+main{
+    display: grid;
+    grid-template-rows: 20% auto;
+    grid-template-columns: 50% auto;
+}
+
+header{
+    grid-row: 1;
+}
+
+nav{
+    grid-column: 1;
+    grid-row: 2;
+    background-color: #f7f7d0;
+}
+
+#principal{
+    grid-column: 2;
+    grid-row: 2;
+}
+
+#series{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 1rem;
+}
+
+@media (max-width: 900px) {
+    #series{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    #series{
+        grid-template-columns: 1fr;
+    }
+}
+
+img{
+    cursor: pointer;
+}
+
+img:hover {
+    background-color: #00ffff;
+    transform: scale(1.05);
+}
+
+.serie {
+    display: grid;
+    justify-items: center;
+}
+
+#serieMuestreo, #serieMuestreoFav {
+    grid-row: 2 / 3;
+    grid-column: 2 / 3;
+}
+
+#botones{
+    grid-row: 3;
+    grid-column: 2;
+    justify-self: center;
+}
+
+button{
+    width: 200px;
+    height: 50px;
+}
+
+.serie.seleccionada {
+    border: 3px solid #0000ff; 
+    border-radius: 5px;  
+}
